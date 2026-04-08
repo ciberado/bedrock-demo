@@ -4,6 +4,10 @@
 import json
 import os
 
+from dotenv import load_dotenv
+
+load_dotenv()
+
 import boto3
 from strands import Agent, tool
 from strands.models.bedrock import BedrockModel
